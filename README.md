@@ -351,8 +351,8 @@ This project was developed collaboratively by aisabri & ael-biya.
 
 | Learner | Contributions |
 |---|---|
-| **aisabri**  | Small and medium sorting algorithms, input validation, flag handling, benchmark mode, operation counters, bonus checker, Makefile. |
-| **ael-biya**  | Simple and complex sorting algorithms, stack implementation, stack operations, rank normalization, disorder calculation, testing and README. |
+| **aisabri**    | Small and medium sorting algorithms, input validation, flag handling, benchmark mode, operation counters, bonus checker, Makefile. |
+| **ael-biya**    | Simple and complex sorting algorithms, stack implementation, stack operations, rank normalization, disorder calculation, testing and README. |
 
 Both of us participated in reviewing and understanding the project.
 
