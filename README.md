@@ -25,19 +25,6 @@ An optional `--bench` flag displays information about the sorting process, inclu
 
 The project also includes a bonus `checker` program that verifies whether a sequence of instructions correctly sorts the stack.
 
-## Features
-
-- Two array-based stacks.
-- Eleven stack operations.
-- Input validation and duplicate detection.
-- Integer rank normalization.
-- Three sorting algorithms.
-- Adaptive algorithm selection based on disorder.
-- Operation counting.
-- Benchmark mode.
-- Bonus checker.
-- No global variables.
-
 ## Instructions
 
 ### Compilation
