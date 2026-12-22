@@ -191,16 +191,11 @@ The number of chunks is calculated using approximately half the square root of t
 How it works:
 
 1. Calculate the number of chunks and the size of each chunk.
-2. Start with the highest rank range.
-3. Scan stack `a`:
-   - If the top element belongs to the current chunk, push it to stack `b` using `pb`.
+2. Phase 1 (`a` → `b`): for each chunk, from the lowest ranks to the highest, make **one pass** over stack `a`:
+   - If the top element belongs to the current chunk, push it to stack `b` using `pb` (if it is in the lower half of the chunk, also `rb` so it goes to the bottom of `b`).
    - Otherwise, rotate stack `a` using `ra`.
-4. After processing the current chunk, find the largest element in stack `b`.
-5. Bring it to the top using `rb` or `rrb`, choosing the shorter direction.
-6. Push it back to stack `a` using `pa`.
-7. Repeat the process with the next lower chunk.
-
-By processing chunks from the highest ranks to the lowest and restoring their elements in descending order, stack `a` is progressively built in ascending order.
+   - The pass stops as soon as the whole chunk has been pushed.
+3. Phase 2 (`b` → `a`): repeatedly find the largest element of `b`, bring it to the top using `rb` or `rrb` (shorter direction) and push it with `pa`.
 
 This approach reduces unnecessary movements compared with the Simple strategy and performs well on moderately disordered inputs.
 
@@ -351,8 +346,8 @@ This project was developed collaboratively by aisabri & ael-biya.
 
 | Learner | Contributions |
 |---|---|
-| **aisabri**    | Small and medium sorting algorithms, input validation, flag handling, benchmark mode, operation counters, bonus checker, Makefile. |
-| **ael-biya**    | Simple and complex sorting algorithms, stack implementation, stack operations, rank normalization, disorder calculation, testing and README. |
+| **aisabri**    | Sorting alogorithms, flag handling, benchmark mode, bonus checker, Makefile. |
+| **ael-biya**    | Stack implementation, operation counters, stack operations, rank normalization, disorder calculation, testing and README. |
 
 Both of us participated in reviewing and understanding the project.
 
