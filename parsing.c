@@ -6,7 +6,7 @@
 /*   By: aisabri <aisabri@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/04 06:33:27 by aisabri           #+#    #+#             */
-/*   Updated: 2026/12/20 18:42:07 by aisabri          ###   ########.fr       */
+/*   Updated: 2026/12/24 08:40:38 by aisabri          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -45,6 +45,11 @@ static int	parse_argument(char *arg, t_stack *a)
 	numbers = ft_split(arg, ' ');
 	if (!numbers)
 		return (0);
+	if (!numbers[0])
+	{
+		free_split(numbers);
+		return (0);
+	}
 	i = 0;
 	while (numbers[i])
 	{

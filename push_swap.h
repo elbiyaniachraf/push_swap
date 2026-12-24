@@ -38,6 +38,8 @@ typedef struct s_stats
 	int	ops[OP_COUNT];
 }	t_stats;
 
+
+
 typedef struct s_stack
 {
 	int		*data;

@@ -31,7 +31,7 @@ bonus: $(CHECKER)
 $(CHECKER): $(OBJ) $(BONUS_OBJ)
 	$(CC) $(CFLAGS) $(OBJ) $(BONUS_OBJ) -o $(CHECKER)
 
-%.o: %.c
+%.o: %.c push_swap.h checker_bonus.h gnl_bonus.h
 	$(CC) $(CFLAGS) -c $< -o $@
 
 clean:
